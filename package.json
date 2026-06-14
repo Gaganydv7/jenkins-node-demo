@@ -1,0 +1,17 @@
+{
+  "name": "jenkins-node-demo",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest",
+    "build": "echo Build completed"
+  },
+  "dependencies": {
+    "express": "latest"
+  },
+  "devDependencies": {
+    "jest": "latest",
+    "supertest": "latest"
+  }
+}
