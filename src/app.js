@@ -2,7 +2,8 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-  res.send('Hello from Jenkins CI/CD!');
+  // res.send('Hello from Jenkins CI/CD!');
+  res.send('Hello Jenkins Auto Deploy!');
 });
 
 if (require.main === module) {
