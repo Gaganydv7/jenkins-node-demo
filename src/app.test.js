@@ -1,12 +1,9 @@
-const express = require('express');
-const app = express();
+const request = require('supertest');
+const app = require('./app');
 
-app.get('/', (req, res) => {
-  res.send('Hello from Jenkins CI/CD!');
+test('GET / should return message', async () => {
+  const res = await request(app).get('/');
+
+  expect(res.statusCode).toBe(200);
+  expect(res.text).toBe('Hello from Jenkins CI/CD!');
 });
-
-if (require.main === module) {
-  app.listen(3000, () => console.log('Server running on port 3000'));
-}
-
-module.exports = app;
